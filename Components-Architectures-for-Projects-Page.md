@@ -4,12 +4,12 @@
 
 #### Src>Components>
 
-* **ApplicationBar**
+* **AppBar**
 	1. which can receive any number of props list, log in details and title, etc
 	2. Acts as a higher-order component which provides different usage to 
 	project list, sync, new project, and profile component
 
-* **SliderTabs**
+* **AppSlider**
 	1. Independent components which can receive a set of list of title and actions
 	2. Provides multiple usages inside home page also (eg. search)
 
@@ -25,14 +25,14 @@
 	1. Functional components to receive MD raw file as per the usage and converts
 	2. Provides editing capability with the help of `markdown-translatable`
 
-* **ProjectList**
+* **ItemList**
 	1. Functional Component of the list which takes a set of metadata of list from file 
 	or any storage
 	2. It can be used with multiple props value for different scenarios
 	(eg: starred and unstarred, sorting, a simple list of filenames or books inside finder, etc.)
 	3. should be capable of editing and deleting the list items
 
-* **Validation**
+* **Validator**
 	1. It can be a hook `useValidator` which takes in the multiple field values and validates based on required criteria.
 	2. Returns success, errors, and warnings
 
@@ -43,7 +43,7 @@
 	1. Which is used to display pictures in different sizes in multiple scenarios
 	2. Can accept image src path or baseUrl and dimensions props
 
-* **LoginUI**
+* **Login**
 	1. Reusable functional component with UI
 	2. Should be able to receive custom styles as per the usage
 	3. Can handle state (remember me) and pass to the children
@@ -51,8 +51,8 @@
 
 * **ProjectListPane**
 
-* **ProfileEdit**
+* **Profile**
 
-* **CreateNewProject**
+* **NewProject**
 
 * **Sync**
