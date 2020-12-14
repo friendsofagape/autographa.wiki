@@ -9,7 +9,7 @@
 	2. Acts as a higher-order component which provides different usage to 
 	project list, sync, new project, and profile component
 
-* **AppSlider**
+* **Drawer**
 	1. Independent components which can receive a set of list of title and actions
 	2. Provides multiple usages inside home page also (eg. search)
 
